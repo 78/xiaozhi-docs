@@ -12,7 +12,7 @@ reviewNote: >-
   different physical modules still need hardware reproduction.
 translation:
   status: review
-  sourceHash: 8c6b70084165aaff4e78c88625964e5010e8ffabb2a3414053c455bb50561512
+  sourceHash: 21e770d7b7b6b1d74590289b06c635c8660ffb423164ad6227c131ab2116a2d2
   reviewedAt: '2026-11-15'
 ---
 # Build a basic ESP32-S3 breadboard XiaoZhi
@@ -57,7 +57,7 @@ The first photo shows the basic microphone/amplifier build; the second adds an O
 | Firmware board | `bread-compact-wifi`; `bread-compact-wifi-128x64` for 128×64 |
 | Other parts | Breadboards, short jumpers, a reliable USB data cable, and USB power adequate for the load |
 
-The pins follow the [firmware v2.6.0 configuration](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/bread-compact-wifi/config.h), using its default separate input/output I2S wiring. Other chips, N8R2, camera, LCD, and 4G variants need their own configuration checks; appearance alone does not justify reusing this table.
+The pins follow the [v2.6.0 board configuration](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/bread-compact-wifi/config.h) in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository, using its default separate input/output I2S wiring. Other chips, N8R2, camera, LCD, and 4G variants need their own configuration checks; appearance alone does not justify reusing this table.
 
 <a name="materials"></a>
 

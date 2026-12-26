@@ -63,7 +63,7 @@ sourceArticles: ["DOC-33"]
 
 按照[固件 MCP 使用文档](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/docs/mcp-usage.md)定义清晰的工具名、用途和 bool/int/string 参数。区分 `AddTool` 与 `AddUserOnlyTool`：普通模型可调用工具和只面向用户发起的特权操作不同。
 
-GPIO 类型、板级注册和协议定义都在固件项目维护；本页不复制整份 C++ 补丁，避免与版本分叉。
+GPIO 类型、板级注册和协议定义都在设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 维护；本页不复制整份 C++ 补丁，避免与版本分叉。
 
 <a name="verify"></a>
 

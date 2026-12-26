@@ -25,7 +25,7 @@ reviewNote: "正式 Release v2.6.0 已核验；并未逐个运行所有板型二
 | 使用发布好的默认固件 | [v2.6.0 正式固件](./releases/v2.6.0.md)：选择与板型、屏幕及联网方式匹配的包 |
 | 使用自己的硬件或修改代码 | [本地构建](../development/build-firmware.md)，并使用独立板型身份 |
 
-截至 **2026-11-14**，本页核对的正式版本是 **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)**。后续是否已有更新，以 Releases 的正式发布说明为准；本文不把某个固定版本永久称作“最新版”。
+截至 **2026-11-14**，本页核对的正式版本来自设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)**。后续是否已有更新，以该仓库 Releases 的正式发布说明为准；本文不把某个固定版本永久称作“最新版”。
 
 <a name="identify"></a>
 
@@ -112,3 +112,5 @@ sha256sum merged-binary.bin
 ## 下一步 {#next}
 
 大部分设备直接进入[在线编译并烧录](https://xiaozhi.me/console/firmware-builder)；需要离线安装时看[烧录与升级](./flashing.md)。如果板型不在列表中，阅读[自定义开发板](../development/custom-board.md)，先建立可以追溯的固件身份。
+
+小智 AI 硬件端与通信协议开源仓库 GitHub：[78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)

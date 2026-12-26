@@ -10,7 +10,7 @@ reviewNote: >-
   guide.
 translation:
   status: review
-  sourceHash: f684a5686e4f707760befec56ba6a2af995a8b16ff6ce9709f88cf3bd0a15b5b
+  sourceHash: 2d336be9fcda6e7c4047480698d7ae54c319215f14a4067f43aee46d5311ef0b
   reviewedAt: '2026-11-15'
 pageClass: docs-home
 ---
@@ -19,7 +19,7 @@ pageClass: docs-home
 
 # Guides & Help
 
-Open the guide you need, or search for your hardware or problem.
+Open the guide you need, or search for your hardware or problem. XiaoZhi AI open-source hardware & protocol repository on GitHub: [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32).
 
 <div class="home-quick-links">
 

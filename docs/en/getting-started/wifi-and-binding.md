@@ -9,7 +9,7 @@ reviewNote: >-
   live binding flow still need community testing.
 translation:
   status: review
-  sourceHash: 59da7afeee7126ddfc6b19bd2aa7772c14f3bb06ffba5dad51a2fa3353e30f04
+  sourceHash: 5e9e31588f0dcb35e2475a7ad0b83d1e6959d23ed0e557a65e2493a1442af030
   reviewedAt: '2026-11-15'
 ---
 # Connect and bind your device
@@ -116,4 +116,4 @@ The Console lists your device, the device stops repeatedly requesting a code, an
 
 Choose the agent's language, role, and voice in the Console. Continue with [MCP quick start](../mcp/quickstart.md) for tools, or use [troubleshooting](../faq/index.md) if something fails.
 
-Firmware provisioning behavior is defined by the [v2.6.0 Wi-Fi implementation](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/common/wifi_board.cc).
+Firmware provisioning behavior is defined in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) device firmware repository; see the [v2.6.0 Wi-Fi implementation](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/common/wifi_board.cc).
