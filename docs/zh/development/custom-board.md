@@ -25,7 +25,7 @@ reviewNote: "适配流程已对照固件开发板指南；这里的配置是结�
 不要改完标准板的 `config.h`，仍把设备上报为原板的标准固件。后续 OTA 可能匹配到原板固件并覆盖定制接线。独立身份是适配的一部分。
 :::
 
-完整代码接口由[固件 v2.6.0 开发板指南](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board_zh.md)维护。本页说明工作顺序，不另建一套板级 API 规范。
+完整代码接口由设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 [v2.6.0 开发板指南](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board_zh.md)维护。本页说明工作顺序，不另建一套板级 API 规范。
 
 <a name="hardware"></a>
 
@@ -121,4 +121,4 @@ python scripts/build.py my-s3-prototype --name my-s3-prototype-oled32 --language
 
 ## 下一步 {#next}
 
-向固件项目提交适配时一并提供电路、板型说明和验证结果。在线编译只在相应板型进入当前选项目录后提供支持；尚未收录时继续使用本地构建。
+向 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 提交适配时一并提供电路、板型说明和验证结果。在线编译只在相应板型进入当前选项目录后提供支持；尚未收录时继续使用本地构建。

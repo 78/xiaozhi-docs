@@ -9,7 +9,7 @@ reviewNote: >-
   layout-migration behavior still need hardware verification.
 translation:
   status: review
-  sourceHash: 85922489a3d0aaf062389cad6245ce9597e7f31a6b53d0264b2eac7d6b63d48a
+  sourceHash: 5e046e5af8425888707e225c4fce7785f62eda44b5d535e68db247392c7640c9
   reviewedAt: '2026-11-15'
 ---
 # Flash and upgrade firmware
@@ -27,7 +27,7 @@ Before flashing, confirm which board you are writing to, which image type you ha
 | Moving from an older partition layout or changing board identity | Check the release notes and prepare to provision again; install a merged image manually when required |
 | Testing source changes | Follow [local builds](../development/build-firmware.md) and use `idf.py flash monitor` |
 
-Record the firmware version, board ID, Flash/PSRAM, display specifications, and current provisioning state. Retain agent settings in your Console account; reflashing firmware and unbinding an account are different operations.
+Record the firmware version, board ID, Flash/PSRAM, display specifications, and current provisioning state. Device firmware source code and release upgrade notes are maintained in [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32). Retain agent settings in your Console account; reflashing firmware and unbinding an account are different operations.
 
 <a name="prepare"></a>
 

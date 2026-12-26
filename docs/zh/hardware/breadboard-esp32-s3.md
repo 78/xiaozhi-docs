@@ -50,7 +50,7 @@ reviewNote: "引脚已对照 v2.6.0 板型源码和器件资料；整套接线�
 | 固件板型 | `bread-compact-wifi`；128×64 对应 `bread-compact-wifi-128x64` |
 | 其他 | 面包板、短跳线、可靠的 USB 数据线及满足负载的 USB 供电 |
 
-本文引脚对照[固件 v2.6.0 配置](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/bread-compact-wifi/config.h)，采用其默认的分离输入/输出 I2S 接法。其他芯片、N8R2、摄像头版、LCD 版及 4G 版应核对各自配置，不能只凭外观沿用本表。
+本文引脚对照设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 [v2.6.0 板型配置](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/bread-compact-wifi/config.h)，采用其默认的分离输入/输出 I2S 接法。其他芯片、N8R2、摄像头版、LCD 版及 4G 版应核对各自配置，不能只凭外观沿用本表。
 
 <a name="materials"></a>
 

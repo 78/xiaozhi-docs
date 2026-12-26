@@ -10,7 +10,7 @@ reviewNote: >-
   guide.
 translation:
   status: review
-  sourceHash: f684a5686e4f707760befec56ba6a2af995a8b16ff6ce9709f88cf3bd0a15b5b
+  sourceHash: 773284fafe29ce88127cd0c34b25e12de372ad202187f74fced5b829add91276
   reviewedAt: '2026-11-15'
 pageClass: docs-home
 ---
@@ -19,7 +19,7 @@ pageClass: docs-home
 
 # Guides & Help
 
-Open the guide you need, or search for your hardware or problem.
+Open the guide you need, or search for your hardware or problem. Device firmware is open-source on GitHub: [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32).
 
 <div class="home-quick-links">
 

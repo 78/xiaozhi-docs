@@ -11,7 +11,7 @@ sourceArticles:
   - DOC-21
 translation:
   status: review
-  sourceHash: 44cd49754f837d982b007ca0cc5e946e4a35f0cd485f5d77e716aa3db2ee6c07
+  sourceHash: c2a305d3ea12242a115ac3b9b8af6c1896466a49b9083c74cd33af01b54be9eb
   reviewedAt: '2026-11-15'
 ---
 # Audio processing and echo cancellation
@@ -28,7 +28,7 @@ AEC reduces the effect of a device's playback being picked up again by its micro
 | Server-side AEC | Firmware uplink processing and explicit server support; the current configuration is marked unstable |
 | No AEC | First establish basic audio using buttons or another interaction mode |
 
-This guide follows the [versioned repository Kconfig](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/main/Kconfig.projbuild). Support changes by version; check that version's dependencies first.
+This guide follows the [versioned Kconfig](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/main/Kconfig.projbuild) in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository. Support changes by version; check that version's dependencies first.
 
 <figure class="source-figure">
 
@@ -37,7 +37,7 @@ This guide follows the [versioned repository Kconfig](https://github.com/78/xiao
 <figcaption>The two audio paths compared by AEC. Click to view full size.</figcaption>
 </figure>
 
-This shows signal relationships, not a circuit for adding a microphone or wires. The board and Codec implementation determine the reference input's actual source.
+This shows signal relationships, not a circuit for adding a microphone or wires. The board and Codec implementation determine the reference input's actual source; declared board input and reference channels are listed in [docs/audio-codec-input-audit.md](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/audio-codec-input-audit.md) (a code declaration does not replace hardware acoustic and timing verification).
 
 <a name="baseline"></a>
 

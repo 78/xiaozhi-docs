@@ -2,17 +2,21 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 
-const { page, lang, site, frontmatter } = useData()
+const { page, lang, site, theme, frontmatter } = useData()
 const zh = computed(() => lang.value.startsWith('zh'))
-const licenseUrl = computed(() => `${site.value.themeConfig.socialLinks?.find(link => link.icon === 'github')?.link}/blob/main/LICENSE-DOCS`)
+const docsRepository = computed(() =>
+  theme.value.editLink?.pattern?.replace(/\/edit\/[^/]+\/docs\/:path$/, '')
+  || site.value.themeConfig.socialLinks?.find((link: { icon?: string }) => link.icon === 'github')?.link
+  || 'https://github.com/78/xiaozhi-docs'
+)
+const licenseUrl = computed(() => `${docsRepository.value}/blob/main/LICENSE-DOCS`)
 const url = computed(() => {
-  const repository = site.value.themeConfig.socialLinks?.find(link => link.icon === 'github')?.link
   const params = new URLSearchParams({
     template: 'documentation.yml',
     title: `[Docs] ${page.value.title}`,
     page: `https://docs.xiaozhi.me/${page.value.relativePath.replace(/index\.md$/, '').replace(/\.md$/, '.html')}`
   })
-  return `${repository}/issues/new?${params}`
+  return `${docsRepository.value}/issues/new?${params}`
 })
 </script>
 

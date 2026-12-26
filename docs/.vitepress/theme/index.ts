@@ -5,6 +5,7 @@ import PageNotice from './PageNotice.vue'
 import PageFeedback from './PageFeedback.vue'
 import SourceMaterials from './SourceMaterials.vue'
 import CommunityLink from './CommunityLink.vue'
+import RepoLinks from './RepoLinks.vue'
 import { LANGUAGE_CHOICE_KEY } from './language-preference.mjs'
 import './style.css'
 
@@ -14,7 +15,8 @@ export default {
     return h(DefaultTheme.Layout, null, {
       'doc-before': () => h(PageNotice),
       'doc-after': () => h(PageFeedback),
-      'nav-bar-content-after': () => h(CommunityLink)
+      'nav-bar-content-after': () => [h(RepoLinks), h(CommunityLink)],
+      'nav-screen-content-after': () => h(RepoLinks, { screen: true })
     })
   },
   enhanceApp({ app }) {

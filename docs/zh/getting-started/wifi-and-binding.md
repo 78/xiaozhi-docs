@@ -111,4 +111,4 @@ reviewNote: "热点/BluFi 和六位设备码已对照代码；不同手机、板
 
 在控制台选择智能体的语言、角色和音色。需要工具能力时继续[MCP 快速开始](../mcp/quickstart.md)；遇到异常查看[常见问题](../faq/index.md)。
 
-固件配网行为参照 [v2.6.0 Wi-Fi 实现](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/common/wifi_board.cc)。
+固件配网行为参照设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 [v2.6.0 Wi-Fi 实现](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/boards/common/wifi_board.cc)。

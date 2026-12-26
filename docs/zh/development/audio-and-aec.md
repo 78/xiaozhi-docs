@@ -22,7 +22,7 @@ AEC 用来降低设备播放的声音被麦克风再次拾取的影响。是否�
 | 服务端 AEC | 固件的上行处理路径与服务端明确支持；当前配置标为不稳定 |
 | 不启用 AEC | 先用按键或其他交互模式验证音频基础能力 |
 
-本页依据[当前仓库 Kconfig](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/main/Kconfig.projbuild)。支持范围随版本变化，先检查所用版本的依赖条件。
+本页依据设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的[版本化 Kconfig](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/main/Kconfig.projbuild)。支持范围随版本变化，先检查所用版本的依赖条件。
 
 <figure class="source-figure">
 
@@ -31,7 +31,7 @@ AEC 用来降低设备播放的声音被麦克风再次拾取的影响。是否�
 <figcaption>AEC 要比较哪两路声音。点击查看大图。</figcaption>
 </figure>
 
-这是信号关系图，不是新增麦克风或接线的电路图。参考输入的实际来源由板型与 Codec 实现决定。
+这是信号关系图，不是新增麦克风或接线的电路图。参考输入的实际来源由板型与 Codec 实现决定；各板型源码声明的输入与参考通道可查 [docs/audio-codec-input-audit.md](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/audio-codec-input-audit.md)（源码声明不代替实机声学与时序验证）。
 
 <a name="baseline"></a>
 

@@ -38,6 +38,7 @@ export default defineConfig({
   },
   buildEnd: writeDiscoveryFiles,
   markdown: {
+    externalLinks: { target: '_blank', rel: 'noopener' },
     image: { lazyLoading: true },
     config(md) {
       // GitHub uses named anchors; VitePress already gives the following heading this ID.
@@ -202,7 +203,6 @@ export default defineConfig({
   },
   themeConfig: {
     logo: { src: '/logo.svg', alt: 'XiaoZhi' },
-    socialLinks: [{ icon: 'github', link: repositoryUrl }],
     search: {
       provider: 'local',
       options: {

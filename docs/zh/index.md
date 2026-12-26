@@ -11,7 +11,7 @@ pageClass: docs-home
 
 # 教程与帮助
 
-直接打开你需要的教程，或搜索硬件型号和遇到的问题。
+直接打开你需要的教程，或搜索硬件型号和遇到的问题。设备端固件开源在 GitHub：[78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)。
 
 <div class="home-quick-links">
 
