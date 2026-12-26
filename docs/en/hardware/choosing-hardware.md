@@ -11,7 +11,7 @@ sourceArticles:
   - DOC-10
 translation:
   status: review
-  sourceHash: 0f692bd58c8825aad2639f21ddb1d8db5b9488d82b43f05f6f80744af2f98a4d
+  sourceHash: 31c1f516e0e788f725cd46adc205963b270e9e1dc1c595a709d2bafd8e3a1cc9
   reviewedAt: '2026-11-15'
 ---
 # Choose hardware for XiaoZhi
@@ -42,7 +42,7 @@ Choose a complete setup with clear firmware support and wiring instructions befo
 
 ## Before buying {#checklist}
 
-- **Controller and memory:** complete module model, Flash/PSRAM capacity and interface, and current firmware support.
+- **Controller and memory:** complete module model, Flash/PSRAM capacity and interface, and current support in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository.
 - **Microphone/codec:** I2S, PDM, or analog interface; signal direction, supply, and channel selection.
 - **Amplifier:** input format, allowed voltage, load impedance, enable behavior, and default gain circuit.
 - **Display:** driver, resolution, interface, address, pins, backlight driver, and module voltage.

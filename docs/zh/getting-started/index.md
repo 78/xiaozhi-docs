@@ -25,7 +25,7 @@ status: "published"
 ## 四步完成第一轮对话 {#first-conversation}
 
 1. **确认硬件**：找到芯片、板型及屏幕/音频规格。
-2. **准备固件**：大部分设备优先用[官方在线编译与烧录](https://xiaozhi.me/console/firmware-builder)，按[操作指南](../firmware/online-builder.md)安装。未引出 USB 下载接口的板卡按其说明选择方式，见[例外情况](../firmware/flashing.md#prepare)。
+2. **准备固件**：设备端固件源码维护在 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)。大部分设备优先用[官方在线编译与烧录](https://xiaozhi.me/console/firmware-builder)，按[操作指南](../firmware/online-builder.md)安装。未引出 USB 下载接口的板卡按其说明选择方式，见[例外情况](../firmware/flashing.md#prepare)。
 3. **连接网络**：完成[热点或 BluFi 配网](./wifi-and-binding.md)。
 4. **绑定并对话**：在控制台输入设备六位码，按键或用已配置的唤醒词开始对话。
 

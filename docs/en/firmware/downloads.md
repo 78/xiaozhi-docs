@@ -9,7 +9,7 @@ reviewNote: >-
   downloading.
 translation:
   status: review
-  sourceHash: 02a25845b6efa25e40a95ff876fc308fa2ff3f3b7632f93e50935c99cda45a90
+  sourceHash: 747eb8b96688ae32d84d2f7f493db81ca68d35516c92b82f93d2bf24ac5ec0b0
   reviewedAt: '2026-11-15'
 ---
 # Download and choose firmware
@@ -30,7 +30,7 @@ Use the alternatives below when you need a fixed historical version, an offline 
 | A released default build | [v2.6.0 release downloads](./releases/v2.6.0.md): match the board, display, and networking variant |
 | Custom hardware or code changes | [Build locally](../development/build-firmware.md) with a separate board identity |
 
-As of **2026-11-14**, the official release checked for this page is **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)**. Check official Release notes for later versions; a fixed version in this guide is not permanently “the latest.”
+As of **2026-11-14**, the official release checked for this page is **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)** from the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository. Check that repository's Release notes for later versions; a fixed version in this guide is not permanently “the latest.”
 
 <a name="identify"></a>
 
@@ -117,3 +117,5 @@ You can identify the firmware's source, version, target chip, board variant, and
 ## Next steps {#next}
 
 For most devices, [build and flash online](https://xiaozhi.me/console/firmware-builder). For offline installation, see [flashing and upgrades](./flashing.md). If the board is missing, read [custom board support](../development/custom-board.md) and establish a traceable firmware identity first.
+
+XiaoZhi AI open-source hardware & protocol repository on GitHub: [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)

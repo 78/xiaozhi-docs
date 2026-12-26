@@ -11,12 +11,12 @@ sourceArticles:
   - DOC-31
 translation:
   status: review
-  sourceHash: 3c0db3016d18da12650654c6f2531614b48039d2dc578499b64beaf811f4dca1
+  sourceHash: 04b2318c68477d147e12d0a243191011381f70661d57f47bf4ef675f7b9448b4
   reviewedAt: '2026-11-15'
 ---
 # Find supported boards and variants
 
-“A product is for sale,” “it uses an S3,” and “the selected firmware supports it” are different claims. Check actual support in the firmware repository and current build catalog.
+“A product is for sale,” “it uses an S3,” and “the selected firmware supports it” are different claims. Check actual support in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository and current build catalog.
 
 <a name="scope"></a>
 

@@ -11,7 +11,7 @@ sourceArticles:
   - DOC-33
 translation:
   status: review
-  sourceHash: 5a1c8a1dae664a931200baa5564943d60418a2b08599fba5eb28c382b3b96f74
+  sourceHash: 5ad393d35f6f3cf5753af2c40a89cacc1ee27db6195cbb4f90e1f3c7f5aab0bb
   reviewedAt: '2026-11-15'
 ---
 # Control a GPIO indicator with MCP
@@ -69,7 +69,7 @@ Expand the recording to see directory navigation. It uses another IDE version an
 
 Follow the [firmware MCP guide](https://github.com/78/xiaozhi-esp32/blob/4de00aed740595a8713b01f8332b9b2cf30685bc/docs/mcp-usage.md) for clear names, purposes, and bool/int/string parameters. Distinguish `AddTool` from `AddUserOnlyTool`: ordinary model-callable tools differ from privileged operations initiated by a user.
 
-The firmware project maintains GPIO types, board registration, and protocol definitions. Use its versioned implementation rather than a separate copied C++ patch.
+The [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository maintains GPIO types, board registration, and protocol definitions. Use its versioned implementation rather than a separate copied C++ patch.
 
 <a name="verify"></a>
 

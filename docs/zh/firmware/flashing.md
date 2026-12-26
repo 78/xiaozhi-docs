@@ -22,7 +22,7 @@ reviewNote: "流程已对照 Console 分区烧录实现与 esptool 文档；浏�
 | 从旧分区布局迁移，或更换固件板型 | 核对发布说明，准备重新配网；需要时使用完整镜像手动安装 |
 | 修改源码后测试 | 按[本地构建](../development/build-firmware.md)使用 `idf.py flash monitor` |
 
-先记录固件版本、板型 ID、Flash/PSRAM、屏幕规格及当前配网情况。需要恢复的角色设置留在自己的控制台中；不要将“重刷固件”与“解绑账号”混为一谈。
+先记录固件版本、板型 ID、Flash/PSRAM、屏幕规格及当前配网情况。设备端固件源码与各版本升级说明维护在 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)。需要恢复的角色设置留在自己的控制台中；不要将“重刷固件”与“解绑账号”混为一谈。
 
 <a name="prepare"></a>
 

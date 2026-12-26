@@ -9,7 +9,7 @@ reviewNote: >-
   guide.
 translation:
   status: review
-  sourceHash: d0dc0c635cb61171a1cd6a755aea835a7cba5568daa7be6413f7e5223f851774
+  sourceHash: 98cbe0193275521fc33dc4e46a41e71142e8cac6161156534613435423f13eeb
   reviewedAt: '2026-11-15'
 ---
 # Getting started with XiaoZhi
@@ -32,7 +32,7 @@ The goal is simple: connect the device to the internet, bind it to your account 
 ## Four steps to your first conversation {#first-conversation}
 
 1. **Identify the hardware:** confirm the chip, board model, display, and audio specifications.
-2. **Prepare the firmware:** for most devices, use the [official online builder and flasher](https://xiaozhi.me/console/firmware-builder), following the [online guide](../firmware/online-builder.md). Boards without an exposed USB download interface need their board-specific method; see the [exceptions](../firmware/flashing.md#prepare).
+2. **Prepare the firmware:** device firmware source code is maintained in [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32). For most devices, use the [official online builder and flasher](https://xiaozhi.me/console/firmware-builder), following the [online guide](../firmware/online-builder.md). Boards without an exposed USB download interface need their board-specific method; see the [exceptions](../firmware/flashing.md#prepare).
 3. **Connect to a network:** complete [hotspot or BluFi provisioning](./wifi-and-binding.md).
 4. **Bind and talk:** enter the six-digit device code in the Console, then press the conversation button or use the configured wake word.
 

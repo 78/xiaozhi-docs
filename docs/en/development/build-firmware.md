@@ -9,7 +9,7 @@ reviewNote: >-
   not run on this machine; platform test results are welcome.
 translation:
   status: review
-  sourceHash: b70a50c29d9166e5c8b27eda4fd85a2d8d50f163c375b4353dfe8166026febb2
+  sourceHash: a60263f963bfdcbbcb4bfbcd750cddd09c45d22402d1bb2c03578fa58db5ec17
   reviewedAt: '2026-11-15'
 ---
 # Set up a local firmware build
@@ -20,7 +20,7 @@ Set up locally when changing source code, pins, or hardware support. For an exis
 
 ## Versions and preparation {#scope}
 
-This guide uses **XiaoZhi firmware v2.6.0**. Its [versioned README](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/README.md) requires ESP-IDF 6.0.1 or later and recommends the **`release/v6.1` branch**. Use that branch rather than the `v6.1` release tag because of a known C3 issue.
+This guide uses **v2.6.0** of the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) open-source device firmware. Its [versioned README](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/README.md) requires ESP-IDF 6.0.1 or later and recommends the **`release/v6.1` branch**. Use that branch rather than the `v6.1` release tag because of a known C3 issue.
 
 Prepare Git, a Python version supported by ESP-IDF, and system build dependencies. Windows, Linux, and macOS prerequisites differ; follow [Espressif's installation guide](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html) for your platform first. The examples below target ESP32-S3.
 

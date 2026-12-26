@@ -9,7 +9,7 @@ reviewNote: >-
   still needs compilation and hardware tests.
 translation:
   status: review
-  sourceHash: 8e752fdfc94a59fa5cde5e0b63f558e36e3d578b3ba746ee08f78b581d2865ab
+  sourceHash: 70855887ea07a04083525921ddd486d4e60e5faaea0192f86cedd592ab12f40b
   reviewedAt: '2026-11-15'
 ---
 # Custom boards and pin assignments
@@ -30,7 +30,7 @@ Changing pins involves more than GPIO numbers. Firmware must initialize audio, d
 Do not change a standard board's `config.h` while reporting the device as that board's standard firmware. A later OTA could select the original firmware and overwrite support for custom wiring. Identity is part of hardware integration.
 :::
 
-The [firmware v2.6.0 custom-board guide](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board.md) owns the complete code interfaces. This page describes the workflow rather than a separate board API specification.
+The [v2.6.0 custom-board guide](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board.md) in the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository owns the complete code interfaces. This page describes the workflow rather than a separate board API specification.
 
 <a name="hardware"></a>
 
@@ -126,4 +126,4 @@ Source rebuilds from clean configuration, the device reports its own identity, a
 
 ## Next steps {#next}
 
-Submit the circuit, board description, and verification results with firmware contributions. The online builder supports a board after it enters the current option catalog. Until then, build locally.
+Submit the circuit, board description, and verification results when contributing board support to [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32). The online builder supports a board after it enters the current option catalog. Until then, build locally.
