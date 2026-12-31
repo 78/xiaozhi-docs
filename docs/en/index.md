@@ -4,14 +4,14 @@ title: XiaoZhi documentation
 description: Guides for using and developing XiaoZhi AI
 status: review
 layout: home
-reviewedAt: '2026-11-15'
+reviewedAt: '2026-12-31'
 reviewNote: >-
   English translation checked against the current source. Technical and hardware verification limits are stated in the
   guide.
 translation:
   status: review
-  sourceHash: 2d336be9fcda6e7c4047480698d7ae54c319215f14a4067f43aee46d5311ef0b
-  reviewedAt: '2026-11-15'
+  sourceHash: ed51b3535f69eab0f01a579404ca6ad3b53e9bdac0a394ae75f7e7568a4730bc
+  reviewedAt: '2026-12-31'
 pageClass: docs-home
 ---
 <div class="home-intro">
@@ -25,7 +25,7 @@ Open the guide you need, or search for your hardware or problem. XiaoZhi AI open
 
 - [Connect & bind](./getting-started/wifi-and-binding.md)
 - [Build & flash online](./firmware/online-builder.md)
-- [Download firmware](./firmware/releases/v2.6.0.md#download)
+- [Download firmware](./firmware/releases/v2.8.1.md#download)
 - [Build an S3 breadboard](./hardware/breadboard-esp32-s3.md)
 - [Troubleshooting](./faq/index.md)
 
@@ -61,7 +61,7 @@ Open the guide you need, or search for your hardware or problem. XiaoZhi AI open
 - [Online builder](./firmware/online-builder.md)
 - [Choose firmware](./firmware/downloads.md)
 - [Flash & update](./firmware/flashing.md)
-- [v2.6.0 release](./firmware/releases/v2.6.0.md)
+- [v2.8.1 release](./firmware/releases/v2.8.1.md)
 - [v1.9.4 archive](./firmware/releases/v1.9.4.md)
 
 </div>

@@ -9,7 +9,7 @@ reviewNote: >-
   2026-11-14 production Console flashing test on LCKFB LiChuang ESP32-S3; other boards still need community testing.
 translation:
   status: review
-  sourceHash: 19056d6fde8c81577870eb21d8193e68df08b68b1b2d2d949799c613cec6a65f
+  sourceHash: 1bf82b9f4b4a3ee7881bb6d14330d2f15eabcd7d1db1ab2f4691653bf12de37e
   reviewedAt: '2026-12-31'
 ---
 # Build and flash firmware online
@@ -71,7 +71,7 @@ Open the **audio and network** tab to review the options provided for the board.
 <figcaption>Provisioning options for this breadboard build. Available settings depend on the board; do not copy another device's switches.</figcaption>
 </figure>
 
-The firmware snapshot version (for example, 2.8.1) and source commit currently tracked by the online builder appear at the top of the create dialog and may differ in commit or build options from an [official release package](./releases/v2.6.0.md). To reproduce a build, retain the commit and parameters as well as the version number.
+The firmware snapshot version (for example, 2.8.1) and source commit currently tracked by the online builder appear at the top of the create dialog and may differ in commit or build options from an [official v2.8.1 release package](./releases/v2.8.1.md). To reproduce a build, retain the commit and parameters as well as the version number.
 
 <a name="build"></a>
 

@@ -3,8 +3,8 @@ id: "build-firmware"
 title: "搭建环境与本地构建"
 description: "选择匹配的 ESP-IDF 和固件版本，从查询板型到构建、烧录及查看日志。"
 status: "review"
-reviewedAt: "2026-11-14"
-reviewNote: "命令和板型参数已对照 v2.6.0；未在本机安装 ESP-IDF 或执行完整交叉编译，欢迎提交平台实测结果。"
+reviewedAt: "2026-12-31"
+reviewNote: "命令和板型参数已对照 v2.8.1（5575c3dc）更新；ESP-IDF release/v6.1 交叉编译已在 macOS / GitHub Actions 验证，其他平台欢迎提交实测结果。"
 ---
 
 # 搭建环境与本地构建
@@ -15,7 +15,7 @@ reviewNote: "命令和板型参数已对照 v2.6.0；未在本机安装 ESP-IDF 
 
 ## 版本与准备工作 {#scope}
 
-本文使用开源设备端固件 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 **v2.6.0** 版本，按[该版本 README](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/README.md)选择 ESP-IDF：最低 6.0.1，建议 **`release/v6.1` 分支**。由于 C3 的已知问题，这里使用该分支，而不是 `v6.1` 发布 tag。
+本文使用开源设备端固件 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 **v2.8.1** 版本，按[该版本 README](https://github.com/78/xiaozhi-esp32/blob/v2.8.1/README.md)选择 ESP-IDF：最低 6.0.1，建议 **`release/v6.1` 分支**。由于 C3 的已知问题，这里使用该分支，而不是 `v6.1` 发布 tag。
 
 准备 Git、受 ESP-IDF 支持的 Python 和系统构建依赖。Windows、Linux、macOS 的安装前提不同，先按[乐鑫安装指南](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html)完成对应系统准备。下面以 ESP32-S3 为例。
 
@@ -69,12 +69,12 @@ git rev-parse HEAD
 回到存放项目的工作目录，使用固定的正式 tag：
 
 ```sh
-git clone --branch v2.6.0 https://github.com/78/xiaozhi-esp32.git
+git clone --branch v2.8.1 https://github.com/78/xiaozhi-esp32.git
 cd xiaozhi-esp32
 git describe --tags --always
 ```
 
-`--branch v2.6.0` 检出的是 tag，通常处于 detached HEAD；需要保存源码修改时先创建自己的工作分支。
+`--branch v2.8.1` 检出的是 tag，通常处于 detached HEAD；需要保存源码修改时先创建自己的工作分支。
 
 <a name="build"></a>
 
@@ -102,7 +102,7 @@ idf.py reconfigure
 python scripts/build.py --list-wake-words
 ```
 
-构建参数 `--wake-word` 可使用兼容模型名、`nihaoxiaozhi` 或 `disabled`。模型与芯片/内存必须相容；完整参数及当前能力以[版本化开发板指南](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board_zh.md)为准。
+构建参数 `--wake-word` 可使用 `xzwake_small`、`xzwake_tiny`、兼容的 WakeNet 模型名、`nihaoxiaozhi` 或 `disabled`。模型与芯片/内存必须相容；完整参数及当前能力以[版本化开发板指南](https://github.com/78/xiaozhi-esp32/blob/v2.8.1/docs/custom-board_zh.md)为准。
 
 <a name="flash"></a>
 

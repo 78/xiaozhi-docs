@@ -102,9 +102,9 @@ const guides: Record<string, { slug: string; zh: string; en: string; externalZh?
       "en": "Flash & update"
     },
     {
-      "slug": "releases/v2.6.0",
-      "zh": "v2.6.0 正式固件",
-      "en": "v2.6.0 release"
+      "slug": "releases/v2.8.1",
+      "zh": "v2.8.1 正式固件",
+      "en": "v2.8.1 release"
     },
     {
       "slug": "releases/v1.9.4",

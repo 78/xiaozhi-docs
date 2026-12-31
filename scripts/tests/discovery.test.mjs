@@ -8,7 +8,7 @@ test('complete review guides can be indexed without changing editorial status', 
   assert.equal(isIndexable({ status: 'published' }), true)
   for (const data of [
     { status: 'draft' }, {},
-    { status: 'review', redirectTo: '/en/firmware/releases/v2.6.0.html' },
+    { status: 'review', redirectTo: '/en/firmware/releases/v2.8.1.html' },
     { status: 'published', head: [['meta', { name: 'robots', content: 'noindex, follow' }]] },
     { status: 'published', head: [['meta', { name: 'googlebot', content: 'none' }]] }
   ]) assert.equal(isIndexable(data), false)

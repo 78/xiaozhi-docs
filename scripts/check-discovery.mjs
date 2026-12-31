@@ -55,7 +55,7 @@ const robots = await read('robots.txt')
 ensure(/User-agent: \*\nAllow: \/\n/.test(robots) && robots.includes(`Sitemap: ${hostname}/sitemap.xml`) && !/Disallow: \/\S*/.test(robots), 'Crawl policy must allow public documentation and assets')
 for (const path of ['llms.txt', 'zh/llms.txt', 'en/llms.txt']) {
   const text = await read(path)
-  ensure(!/audit\/|\.vitepress\/|releases\/v2\.(2\.4|5\.2)/.test(text), `${path}: internal or retired content in discovery index`)
+  ensure(!/audit\/|\.vitepress\/|releases\/v2\.(2\.4|5\.2|6\.0)/.test(text), `${path}: internal or retired content in discovery index`)
   const localLinks = [...text.matchAll(/\]\((https:\/\/docs\.xiaozhi\.me\/[^)]+)\)/g)].map(match => new URL(match[1]).pathname)
   for (const link of localLinks) await access(resolve(outDir, link.slice(1)))
   if (path !== 'llms.txt') ensure(localLinks.filter(url => url.endsWith('.md')).length === eligible.filter(page => page.path.startsWith(path.slice(0, 3))).length, `${path}: incomplete Markdown index`)

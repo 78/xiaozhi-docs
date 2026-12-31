@@ -3,8 +3,8 @@ id: "downloads"
 title: "下载与选择固件"
 description: "按照芯片、板型和变体选择固件，区分当前安装与历史版本。"
 status: "review"
-reviewedAt: "2026-11-15"
-reviewNote: "正式 Release v2.6.0 已核验；并未逐个运行所有板型二进制，下载前仍需确认自己的硬件。"
+reviewedAt: "2026-12-31"
+reviewNote: "正式 Release v2.8.1（5575c3dc）已核验；并未逐个运行所有板型二进制，下载前仍需确认自己的硬件。"
 ---
 
 # 下载与选择固件
@@ -22,10 +22,10 @@ reviewNote: "正式 Release v2.6.0 已核验；并未逐个运行所有板型二
 | 你的需要 | 获取方式 |
 | --- | --- |
 | 大部分设备的首次安装或常规更新 | [在线编译](./online-builder.md)：按板型选择语言、唤醒词及该板支持的选项 |
-| 使用发布好的默认固件 | [v2.6.0 正式固件](./releases/v2.6.0.md)：选择与板型、屏幕及联网方式匹配的包 |
+| 使用发布好的默认固件 | [v2.8.1 正式固件](./releases/v2.8.1.md)：选择与板型、屏幕及联网方式匹配的包 |
 | 使用自己的硬件或修改代码 | [本地构建](../development/build-firmware.md)，并使用独立板型身份 |
 
-截至 **2026-11-14**，本页核对的正式版本来自设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)**。后续是否已有更新，以该仓库 Releases 的正式发布说明为准；本文不把某个固定版本永久称作“最新版”。
+截至 **2026-12-31**，本页核对的正式版本来自设备端固件仓库 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 的 **[v2.8.1](https://github.com/78/xiaozhi-esp32/releases/tag/v2.8.1)**。后续是否已有更新，以该仓库 Releases 的正式发布说明为准；本文不把某个固定版本永久称作“最新版”。
 
 <a name="identify"></a>
 
@@ -47,7 +47,7 @@ reviewNote: "正式 Release v2.6.0 已核验；并未逐个运行所有板型二
 
 ## 2. 从正式发布页下载 {#release}
 
-1. 从 [v2.6.0 下载入口](./releases/v2.6.0.md)按产品名称、芯片和系列查找对应文件，或打开[官方发布页](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)，先阅读更新内容、支持范围和升级提示。
+1. 从 [v2.8.1 下载入口](./releases/v2.8.1.md)按产品名称、芯片和系列查找对应文件，或打开[官方发布页](https://github.com/78/xiaozhi-esp32/releases/tag/v2.8.1)，先阅读更新内容、支持范围和升级提示。
 2. 在分类表中找到准确的开发板及变体，核对芯片，点击对应的完整 ZIP 文件名下载并解压。不要把 GitHub 自动生成的 **Source code** 压缩包当作已编译固件。
 3. 确认包内文件是完整镜像、OTA 应用镜像还是多文件产物，按[镜像类型说明](./flashing.md#image-types)选择写入方式。
 4. 没有找到准确变体时，改用在线编译或向板卡维护者确认，不选择名称最接近的文件试刷。
@@ -87,7 +87,7 @@ sha256sum merged-binary.bin
 | 改引脚、屏幕或板型 | 先确认适配方案；不让标准固件覆盖定制硬件 |
 | 必须维持旧设备兼容 | 保留明确版本和文件摘要，记录不能升级的原因 |
 
-本站维护两个版本入口：当前的 [v2.6.0 固件列表](./releases/v2.6.0.md)与面向 v1 旧设备的 [v1.9.4 固件列表](./releases/v1.9.4.md)。升级与回退都先核对分区变化，不能默认直接 OTA。
+本站维护两个版本入口：当前的 [v2.8.1 固件列表](./releases/v2.8.1.md)与面向 v1 旧设备的 [v1.9.4 固件列表](./releases/v1.9.4.md)。升级与回退都先核对分区变化，不能默认直接 OTA。
 
 <a name="download-access"></a>
 

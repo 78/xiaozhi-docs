@@ -17,7 +17,7 @@ pageClass: docs-home
 
 - [配网与绑定](./getting-started/wifi-and-binding.md)
 - [在线编译与烧录](./firmware/online-builder.md)
-- [固件下载](./firmware/releases/v2.6.0.md#download)
+- [固件下载](./firmware/releases/v2.8.1.md#download)
 - [S3 面包板搭建](./hardware/breadboard-esp32-s3.md)
 - [故障排查](./faq/index.md)
 
@@ -53,7 +53,7 @@ pageClass: docs-home
 - [在线编译与网页烧录](./firmware/online-builder.md)
 - [下载与选择固件](./firmware/downloads.md)
 - [烧录与升级](./firmware/flashing.md)
-- [v2.6.0 正式固件](./firmware/releases/v2.6.0.md)
+- [v2.8.1 正式固件](./firmware/releases/v2.8.1.md)
 - [v1.9.4 历史固件](./firmware/releases/v1.9.4.md)
 
 </div>

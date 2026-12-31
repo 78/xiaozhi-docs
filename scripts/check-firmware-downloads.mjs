@@ -53,14 +53,15 @@ for (const version of catalog.versions) {
   downloads += version.entries.length
 }
 const navigation = await read('docs/.vitepress/navigation.ts')
+const currentV2 = catalog.versionPolicy.maintained[0]
 for (const version of catalog.versionPolicy.legacyRedirects) {
   if (navigation.includes(`"releases/${version}"`)) throw new Error('Retired version still appears in navigation')
   for (const locale of ['zh', 'en']) {
     const page = matter(await read(`docs/${locale}/firmware/releases/${version}.md`))
-    if (page.data.status !== 'draft' || !page.data.redirectTo?.includes(`/${locale}/firmware/releases/v2.6.0.html`)) {
+    if (page.data.status !== 'draft' || !page.data.redirectTo?.includes(`/${locale}/firmware/releases/${currentV2}.html`)) {
       throw new Error('Preserve retired URLs as draft redirects')
     }
-    if (!page.data.head?.some(item => item[0] === 'meta' && item[1]?.['http-equiv'] === 'refresh' && item[1]?.content.includes('v2.6.0.html'))) {
+    if (!page.data.head?.some(item => item[0] === 'meta' && item[1]?.['http-equiv'] === 'refresh' && item[1]?.content.includes(`${currentV2}.html`))) {
       throw new Error('Retired URL must redirect without JavaScript')
     }
   }

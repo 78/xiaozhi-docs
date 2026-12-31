@@ -3,14 +3,14 @@ id: downloads
 title: Download and choose firmware
 description: 'Choose firmware by chip, board, and variant, and distinguish current installations from historical versions.'
 status: review
-reviewedAt: '2026-11-15'
+reviewedAt: '2026-12-31'
 reviewNote: >-
-  The official v2.6.0 Release was checked. Not every board binary has been run; confirm your hardware before
+  The official v2.8.1 Release (5575c3dc) was checked. Not every board binary has been run; confirm your hardware before
   downloading.
 translation:
   status: review
-  sourceHash: 747eb8b96688ae32d84d2f7f493db81ca68d35516c92b82f93d2bf24ac5ec0b0
-  reviewedAt: '2026-11-15'
+  sourceHash: d2773a8fd0e9b55069f498270b245e929c4a1d479c6b0fe4583473f05c401804
+  reviewedAt: '2026-12-31'
 ---
 # Download and choose firmware
 
@@ -27,10 +27,10 @@ Use the alternatives below when you need a fixed historical version, an offline 
 | What you need | Where to get it |
 | --- | --- |
 | Initial installation or routine updates for most devices | [Online builder](./online-builder.md): select the board, language, wake word, and supported options |
-| A released default build | [v2.6.0 release downloads](./releases/v2.6.0.md): match the board, display, and networking variant |
+| A released default build | [v2.8.1 release downloads](./releases/v2.8.1.md): match the board, display, and networking variant |
 | Custom hardware or code changes | [Build locally](../development/build-firmware.md) with a separate board identity |
 
-As of **2026-11-14**, the official release checked for this page is **[v2.6.0](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0)** from the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository. Check that repository's Release notes for later versions; a fixed version in this guide is not permanently “the latest.”
+As of **2026-12-31**, the official release checked for this page is **[v2.8.1](https://github.com/78/xiaozhi-esp32/releases/tag/v2.8.1)** from the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) firmware repository. Check that repository's Release notes for later versions; a fixed version in this guide is not permanently “the latest.”
 
 <a name="identify"></a>
 
@@ -52,7 +52,7 @@ For example, the [basic S3 breadboard build](../hardware/breadboard-esp32-s3.md)
 
 ## 2. Download from an official release {#release}
 
-1. Find the matching product, chip, and series in the [v2.6.0 download list](./releases/v2.6.0.md), or open the [official Release](https://github.com/78/xiaozhi-esp32/releases/tag/v2.6.0). Read its changes, support scope, and upgrade notes first.
+1. Find the matching product, chip, and series in the [v2.8.1 download list](./releases/v2.8.1.md), or open the [official Release](https://github.com/78/xiaozhi-esp32/releases/tag/v2.8.1). Read its changes, support scope, and upgrade notes first.
 2. Find the exact board and variant in the table, confirm the chip, and download and extract the full ZIP filename shown. GitHub's automatically generated **Source code** archives are not compiled device firmware.
 3. Identify whether the package contains a merged image, an OTA application image, or multiple files. Follow the [image-type instructions](./flashing.md#image-types) for the correct write method.
 4. If you cannot find the exact variant, use the online builder or ask the board maintainer. Do not flash the closest-looking filename as a trial.
@@ -92,7 +92,7 @@ Calculating a hash locally does not prove a file is trustworthy; compare it with
 | Changing pins, display, or board | Establish the adaptation first; do not overwrite custom hardware with an unsuitable standard build |
 | Maintaining compatibility with an older device | Retain the exact version and file hash, and document why it cannot be upgraded |
 
-This site maintains two download entries: the current [v2.6.0 list](./releases/v2.6.0.md) and [v1.9.4 for v1 devices](./releases/v1.9.4.md). Check partition changes before upgrading or downgrading; direct OTA cannot be assumed to work.
+This site maintains two download entries: the current [v2.8.1 list](./releases/v2.8.1.md) and [v1.9.4 for v1 devices](./releases/v1.9.4.md). Check partition changes before upgrading or downgrading; direct OTA cannot be assumed to work.
 
 <a name="download-access"></a>
 

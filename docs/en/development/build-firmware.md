@@ -3,14 +3,14 @@ id: build-firmware
 title: Set up a local firmware build
 description: 'Match ESP-IDF and firmware, select a board, build, flash, and inspect logs.'
 status: review
-reviewedAt: '2026-11-15'
+reviewedAt: '2026-12-31'
 reviewNote: >-
-  Commands and board arguments were compared with v2.6.0. ESP-IDF was not installed and a complete cross-compilation was
-  not run on this machine; platform test results are welcome.
+  Commands and board arguments were updated against v2.8.1 (5575c3dc). ESP-IDF release/v6.1 cross-compilation was
+  verified on macOS and GitHub Actions; test results from other platforms are welcome.
 translation:
   status: review
-  sourceHash: a60263f963bfdcbbcb4bfbcd750cddd09c45d22402d1bb2c03578fa58db5ec17
-  reviewedAt: '2026-11-15'
+  sourceHash: de0935de20a58d9cc02fb9805332c8d91fd8d5b1c50cf335dedd00eeb51b8af7
+  reviewedAt: '2026-12-31'
 ---
 # Set up a local firmware build
 
@@ -20,7 +20,7 @@ Set up locally when changing source code, pins, or hardware support. For an exis
 
 ## Versions and preparation {#scope}
 
-This guide uses **v2.6.0** of the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) open-source device firmware. Its [versioned README](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/README.md) requires ESP-IDF 6.0.1 or later and recommends the **`release/v6.1` branch**. Use that branch rather than the `v6.1` release tag because of a known C3 issue.
+This guide uses **v2.8.1** of the [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) open-source device firmware. Its [versioned README](https://github.com/78/xiaozhi-esp32/blob/v2.8.1/README.md) requires ESP-IDF 6.0.1 or later and recommends the **`release/v6.1` branch**. Use that branch rather than the `v6.1` release tag because of a known C3 issue.
 
 Prepare Git, a Python version supported by ESP-IDF, and system build dependencies. Windows, Linux, and macOS prerequisites differ; follow [Espressif's installation guide](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html) for your platform first. The examples below target ESP32-S3.
 
@@ -74,12 +74,12 @@ Run the second command in the SDK directory to record its exact commit. Branches
 Return to your project workspace and use the fixed release tag:
 
 ```sh
-git clone --branch v2.6.0 https://github.com/78/xiaozhi-esp32.git
+git clone --branch v2.8.1 https://github.com/78/xiaozhi-esp32.git
 cd xiaozhi-esp32
 git describe --tags --always
 ```
 
-Checking out tag `v2.6.0` normally leaves a detached HEAD. Create your own working branch before saving source changes.
+Checking out tag `v2.8.1` normally leaves a detached HEAD. Create your own working branch before saving source changes.
 
 <a name="build"></a>
 
@@ -109,7 +109,7 @@ idf.py reconfigure
 python scripts/build.py --list-wake-words
 ```
 
-`--wake-word` accepts compatible model names, `nihaoxiaozhi`, or `disabled`. The model must match chip and memory resources. See the [versioned custom-board guide](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/docs/custom-board.md) for full arguments and capabilities.
+`--wake-word` accepts `xzwake_small`, `xzwake_tiny`, compatible WakeNet model names, `nihaoxiaozhi`, or `disabled`. The model must match chip and memory resources. See the [versioned custom-board guide](https://github.com/78/xiaozhi-esp32/blob/v2.8.1/docs/custom-board.md) for full arguments and capabilities.
 
 <a name="flash"></a>
 
