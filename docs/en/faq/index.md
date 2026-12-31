@@ -3,14 +3,14 @@ id: faq
 title: Troubleshooting by symptom
 description: 'Isolate serial, boot, network, account, audio, display, and build problems with useful logs.'
 status: review
-reviewedAt: '2026-11-15'
+reviewedAt: '2026-12-31'
 reviewNote: >-
-  Troubleshooting paths were compared with v2.6.0 and the current Console implementation. Resolution of individual
-  faults still requires device tests and community feedback.
+  Troubleshooting paths were updated against v2.8.1 (5575c3dc) and the current Console implementation. Resolution of
+  individual faults still requires device tests and community feedback.
 translation:
   status: review
-  sourceHash: 7e50176d1429c3a645f922f65cfe0c008c680825c33a4569f12d7810a669c585
-  reviewedAt: '2026-11-15'
+  sourceHash: ddf3649b101630742e40d27292b1b3d1611424c48e35cf6cc0af41592b73d13a
+  reviewedAt: '2026-12-31'
 ---
 # Troubleshooting by symptom
 
@@ -85,8 +85,8 @@ Do not publish device codes, full MAC addresses, account phone numbers, or ident
 - **Prompts play but the device cannot hear you:** start with a button-initiated conversation. Check microphone power, data direction, L/R, and acoustic opening. See [Microphone wiring](../hardware/breadboard-esp32-s3.md#microphone).
 - **Speech is recognized but there is no playback:** check volume, amplifier enable, DIN/BCLK/LRC, and load. Do not connect speaker outputs to common-ground headphones; see [Audio output](../hardware/audio-output.md).
 - **Button conversation works but wake detection fails:** check whether wake detection is disabled and whether the model matches chip/memory. C3 and S3 use different models; not all C3 devices lack wake support.
-- **Want to change the wake phrase:** first check compatible options in the [online builder](../firmware/online-builder.md#configure). Custom phrases also depend on chip, PSRAM, and configuration; arbitrary text entry is not available for every board.
-- **Echo remains with AEC enabled:** check reference audio and the supported hardware path. A compile option does not replace circuit and acoustic design; see [firmware audio configuration](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/Kconfig.projbuild).
+- **Want to change the wake phrase:** first check compatible options in the [online builder](../firmware/online-builder.md#configure) (including XiaozhiWake `xzwake_small` / `xzwake_tiny` and preset WakeNet models). Selecting XiaozhiWake with BundleFS v3 / NVS `xiaozhi_wake/config` allows changing phrases without rebuilding; other paths depend on chip, PSRAM, and build configuration.
+- **Echo remains with AEC enabled:** check reference audio, acoustics, and the supported hardware path, and make sure microphone and reference channels do not clip at high playback volume. A compile option does not replace circuit and acoustic design; see [Audio & AEC](../development/audio-and-aec.md) and [firmware audio configuration](https://github.com/78/xiaozhi-esp32/blob/5575c3dcd40fa311b4149ad52e4729f7664e4c84/main/Kconfig.projbuild).
 
 BluFi provisions Wi-Fi; it does not imply Bluetooth-headphone support.
 
@@ -108,7 +108,7 @@ If sound works but display does not, save logs before assuming MCU damage. Onboa
 
 ## Build environment {#build}
 
-For XiaoZhi v2.6.0, ESP-IDF 6.0.1 is the minimum and `release/v6.1` is recommended. Do not mix IDF 5.x environments, old `sdkconfig`, and new source. After switching SDKs, clean and reconfigure using [Local builds](../development/build-firmware.md).
+For XiaoZhi v2.8.1, ESP-IDF 6.0.1 is the minimum and `release/v6.1` is recommended. Do not mix IDF 5.x environments, old `sdkconfig`, and new source. After switching SDKs, clean and reconfigure using [Local builds](../development/build-firmware.md).
 
 For Windows Ninja `CreateProcess` errors caused by command-line length, use the build guide's response-file procedure. Disabling security software is not a general fix.
 

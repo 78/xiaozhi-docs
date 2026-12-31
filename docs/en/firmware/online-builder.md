@@ -3,15 +3,14 @@ id: online-builder
 title: Build and flash firmware online
 description: Generate matching firmware and write it through your browser without installing ESP-IDF.
 status: review
-reviewedAt: '2026-11-15'
+reviewedAt: '2026-12-31'
 reviewNote: >-
-  Production Console flashing was tested on one LCKFB LiChuang ESP32-S3. Progress/success screens and startup logs
-  confirmed 2.6.0, network reconnection, and idle. Other boards and physical display, audio, and conversation remain
-  unverified.
+  Option guidance was updated against the firmware 2.8.1 (5575c3dc) build catalog. Screenshots remain from the
+  2026-11-14 production Console flashing test on LCKFB LiChuang ESP32-S3; other boards still need community testing.
 translation:
   status: review
-  sourceHash: 6d3020556e1d28f44079301efc8d9e75f007b30dbb2f0cda4fd25de5646ceeae
-  reviewedAt: '2026-11-15'
+  sourceHash: 19056d6fde8c81577870eb21d8193e68df08b68b1b2d2d949799c613cec6a65f
+  reviewedAt: '2026-12-31'
 ---
 # Build and flash firmware online
 
@@ -44,13 +43,13 @@ Ordinary signed-in users can access this feature. Task allowances, available ver
 | Target chip and board | Match the physical device; similar names are not enough |
 | Board/build variant | Distinguish display resolution, communication method, and hardware revisions |
 | Firmware language | The device interface and spoken prompts, separate from the website language |
-| Wake word | Choose an available option for the board or disable it; chips do not all support the same models |
+| Wake word | Choose an available option for the board (including compatible XiaozhiWake `xzwake_small` / `xzwake_tiny` and preset WakeNet models) or disable it; chips do not all support the same models |
 | Display, camera, audio | Change only supported options; a missing switch cannot be enabled by pretending the device is another board |
 | Provisioning | Select a hotspot or BluFi path supported by the hardware and firmware |
 
 For the basic OLED breadboard, choose **Bread Compact Wi-Fi**, then verify the board ID and display: `bread-compact-wifi` for 128×32 and `bread-compact-wifi-128x64` for 128×64. Do not choose a different board just to reveal camera options.
 
-AEC needs suitable audio circuitry and a reference signal. A build option alone cannot supply missing hardware.
+AEC needs suitable audio circuitry and a reference signal. Starting with v2.8.1, device-side AEC uses the open-source `xiaozhi-aec` engine and is enabled by default on verified boards such as LCKFB SZPI ESP32-S3 and ESP-VoCat, but a build option alone cannot supply a missing reference hardware path.
 
 <span id="historical-video"></span>
 
@@ -72,7 +71,7 @@ Open the **audio and network** tab to review the options provided for the board.
 <figcaption>Provisioning options for this breadboard build. Available settings depend on the board; do not copy another device's switches.</figcaption>
 </figure>
 
-An online build and the [official v2.6.0 release package](./releases/v2.6.0.md) can show the same “2.6.0” version while using different source commits. To reproduce a build, retain the commit and parameters as well as the version number.
+The firmware snapshot version (for example, 2.8.1) and source commit currently tracked by the online builder appear at the top of the create dialog and may differ in commit or build options from an [official release package](./releases/v2.6.0.md). To reproduce a build, retain the commit and parameters as well as the version number.
 
 <a name="build"></a>
 

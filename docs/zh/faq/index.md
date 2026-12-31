@@ -3,8 +3,8 @@ id: "faq"
 title: "常见问题与排查顺序"
 description: "从串口、启动、配网、绑定和音频症状定位问题，保留有用的日志。"
 status: "review"
-reviewedAt: "2026-11-15"
-reviewNote: "问题路径已按 v2.6.0 和当前 Console 实现整理；具体故障解决结果仍需设备与社区反馈确认。"
+reviewedAt: "2026-12-31"
+reviewNote: "问题路径已按 v2.8.1（5575c3dc）和当前 Console 实现更新；具体故障解决结果仍需设备与社区反馈确认。"
 ---
 
 # 常见问题与排查顺序
@@ -80,8 +80,8 @@ reviewNote: "问题路径已按 v2.6.0 和当前 Console 实现整理；具体�
 - **有提示音，但听不见我**：先用按键发起对话，核对麦克风电源、数据方向、L/R 和拾音孔；基础方案见[麦克风接线](../hardware/breadboard-esp32-s3.md#microphone)。
 - **识别到问题，但扬声器无声**：核对音量、功放使能、DIN/BCLK/LRC 和负载。不要把扬声器端改接共地耳机；见[音频输出](../hardware/audio-output.md)。
 - **按键可对话但唤醒不了**：检查固件是否关闭唤醒、所选模型与芯片/内存是否匹配。C3 与 S3 可用模型不同，不能笼统断言所有 C3 都不支持唤醒。
-- **想改唤醒词**：先看[在线编译](../firmware/online-builder.md#configure)提供的兼容值；自定义词还受芯片、PSRAM 与配置条件限制，不是所有板型都能直接输入任意文字。
-- **开了 AEC 仍有回声**：确认音频参考信号与支持的硬件路径。编译开关不能代替电路与声学设计，参照[固件音频配置](https://github.com/78/xiaozhi-esp32/blob/v2.6.0/main/Kconfig.projbuild)。
+- **想改唤醒词**：先看[在线编译](../firmware/online-builder.md#configure)提供的兼容值（含 XiaozhiWake `xzwake_small` / `xzwake_tiny` 与预置 WakeNet）；选择 XiaozhiWake 搭配 BundleFS v3 / NVS `xiaozhi_wake/config` 可免重编改词，其余路径受芯片、PSRAM 与配置条件限制。
+- **开了 AEC 仍有回声**：确认音频参考信号、声学结构与支持的硬件路径，并检查高音量下麦克风或参考通道是否出现增益削波。编译开关不能代替电路与声学设计，参照[音频处理与 AEC](../development/audio-and-aec.md)及[固件音频配置](https://github.com/78/xiaozhi-esp32/blob/5575c3dcd40fa311b4149ad52e4729f7664e4c84/main/Kconfig.projbuild)。
 
 BluFi 是 Wi-Fi 配网能力，不能由此推断可以连接蓝牙耳机。
 
@@ -103,7 +103,7 @@ BluFi 是 Wi-Fi 配网能力，不能由此推断可以连接蓝牙耳机。
 
 ## 开发环境 {#build}
 
-本页适用小智固件 v2.6.0：最低 ESP-IDF 6.0.1，建议 `release/v6.1` 分支。不要混用 IDF 5.x 的环境、旧 `sdkconfig` 和新源码。切换 SDK 后按[本地构建](../development/build-firmware.md)清理并重新配置。
+本页适用小智固件 v2.8.1：最低 ESP-IDF 6.0.1，建议 `release/v6.1` 分支。不要混用 IDF 5.x 的环境、旧 `sdkconfig` 和新源码。切换 SDK 后按[本地构建](../development/build-firmware.md)清理并重新配置。
 
 Windows 出现 Ninja `CreateProcess` 命令行过长错误时，查看构建指南中的 response file 处理；不要把关闭安全软件作为通用步骤。
 
